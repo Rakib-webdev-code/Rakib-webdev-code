@@ -1,252 +1,235 @@
-<!-- ===================== BANNER ===================== -->
+\<!-- ===================== BANNER ===================== -->
 
-<div align="center">
-  <img src="./banner.png" width="100%" alt="Md. Rakib - Full Stack Developer" />
-</div>
-<br />
+\<div align="center">   \<img src="./banner.png" width="100%" alt="Md. Rakib - Full Stack Developer" /> \</div>
 
-<!-- ===================== CURRENTLY WORKING ON ===================== -->
+\<!-- ===================== INTRODUCTION ===================== -->
 
-<h2 align="center">🚀 Currently Working On</h2>
+\<h1 align="center">Hi 👋, I'm Md. Rakib\</h1>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-Learning-61DAFB?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-Practicing-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-Learning-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Practicing-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+\<h3 align="center">Full Stack Developer | MERN Stack Developer\</h3>
 
-<p align="center">
-  🌱 Learning React and building modern user interfaces
-  <br />
-  💻 Building real-world projects to improve my development skills
-  <br />
-  📘 Practicing TypeScript and writing cleaner code
-  <br />
-  🎨 Improving responsive UI with Tailwind CSS
-  <br />
-  🔧 Strengthening Git & GitHub workflow
-  <br />
-  🧠 Exploring AI Mindset Engineering and AI-Assisted Coding
-</p>
+\<p align="center">   Building modern, scalable, and user-focused web applications. \</p>
 
-<br />
+\<p align="center">   \<a href="[https://md-rakib-six.vercel.app/](https://md-rakib-six.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-8B5CF6?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio" />   \</a>   \<a href="mailto\:tamimislam100100\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EC4899?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EC4899?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a>   \<a href="[https://github.com/Rakib-webdev-code](https://github.com/Rakib-webdev-code)">     \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a> \</p>
 
-<!-- ===================== ABOUT ME ===================== -->
+---
 
-<h2>👨‍💻 About Me</h2>
+\<!-- ===================== ABOUT ME ===================== -->
 
-<p>
-I'm an aspiring Full Stack Web Developer passionate about building
-responsive, user-friendly, and modern web applications.
-</p>
+\<h2>👨‍💻 About Me\</h2>
 
-<p>
-I'm currently learning modern web technologies and improving my
-problem-solving skills by practicing and building real-world projects.
-My goal is to become a professional Full Stack Developer and
-contribute to meaningful projects and open source.
-</p>
+\<p> I'm \<b>Md. Rakib\</b>, a Full Stack Developer specializing in the \<b>MERN Stack and Next.js ecosystem\</b>. I build modern, responsive, and scalable web applications with a strong focus on performance, functionality, and user experience. \</p>
 
-<br />
+\<p> I have professional experience developing full-stack applications, creating responsive frontend interfaces, designing RESTful APIs, managing databases, and implementing authentication and payment systems. \</p>
 
-<!-- ===================== TECH STACK ===================== -->
+\<p> I enjoy solving real-world problems through technology and focus on writing clean, maintainable code while building secure, efficient, and user-friendly digital solutions. \</p>
 
-<h2>🛠️ Tech Stack</h2>
+- 💼 Full Stack Web Application Development
+- 💻 Frontend Development with React and Next.js
+- ⚙️ Backend Development with Node.js and Express.js
+- 🗄️ Database Design and Management with MongoDB
+- 🔐 Authentication, Authorization and OAuth Integration
+- 💳 Payment Gateway Integration
+- 🤖 AI Integration and AI-Assisted Development
 
-<h3>Frontend</h3>
+---
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nextjs" />
-</p>
+\<!-- ===================== TECH STACK ===================== -->
 
-<h3>Backend & Database</h3>
+\<h2>🛠️ Technical Skills & Expertise\</h2>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
-</p>
+\<h3>⭐ Core Technologies\</h3>
 
-<h3>Tools & Technologies</h3>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb&perline=7](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb\&perline=7)" height="65" alt="Core Technologies" /> \</p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
+\<h3>🎨 Frontend Development\</h3>
 
-<br />
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=7](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind\&perline=7)" alt="Frontend Skills" />
+\</p>
 
-<!-- ===================== GITHUB STATS ===================== -->
+\<h3>⚙️ Backend Development\</h3>
 
-<h2>📊 GitHub Stats</h2>
+\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express&perline=7](https://skillicons.dev/icons?i=nodejs,express\&perline=7)" alt="Backend Skills" /> \</p>
 
-<p align="center">
+\<h3>🗄️ Database & Data Management\</h3>
 
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=Rakib-webdev-code&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10"
-    alt="Md. Rakib GitHub Stats"
-    height="180"
-  />
+\<p>   \<img src="[https://skillicons.dev/icons?i=mongodb](https://skillicons.dev/icons?i=mongodb)" alt="MongoDB" />   \<img src="[https://img.shields.io/badge/Mongoose-ODM-880000?style=for-the-badge](https://img.shields.io/badge/Mongoose-ODM-880000?style=for-the-badge)" alt="Mongoose" /> \</p>
 
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs?username=Rakib-webdev-code&layout=compact&theme=tokyonight&hide_border=true&border_radius=10"
-    alt="Md. Rakib Top Languages"
-    height="180"
-  />
+\<h3>🔐 Authentication & Authorization\</h3>
 
-</p>
+\<p>   \<img src="[https://img.shields.io/badge/JWT-Authentication-000000?style=for-the-badge&logo=jsonwebtokens](https://img.shields.io/badge/JWT-Authentication-000000?style=for-the-badge\&logo=jsonwebtokens)" alt="JWT" />   \<img src="[https://img.shields.io/badge/Better%20Auth-Authentication-111827?style=for-the-badge](https://img.shields.io/badge/Better%20Auth-Authentication-111827?style=for-the-badge)" alt="Better Auth" />   \<img src="[https://img.shields.io/badge/Google-OAuth-4285F4?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/Google-OAuth-4285F4?style=for-the-badge\&logo=google\&logoColor=white)" alt="Google OAuth" /> \</p>
 
-<br />
+\<h3>💳 Payment Integration\</h3>
 
-<!-- ===================== GITHUB STREAK ===================== -->
+\<p>   \<img src="[https://img.shields.io/badge/SSLCommerz-Payment%20Gateway-008CBA?style=for-the-badge](https://img.shields.io/badge/SSLCommerz-Payment%20Gateway-008CBA?style=for-the-badge)" alt="SSLCommerz" />   \<img src="[https://img.shields.io/badge/Stripe-Payment%20Gateway-635BFF?style=for-the-badge&logo=stripe&logoColor=white](https://img.shields.io/badge/Stripe-Payment%20Gateway-635BFF?style=for-the-badge\&logo=stripe\&logoColor=white)" alt="Stripe" /> \</p>
 
-<h2>🔥 GitHub Streak</h2>
+\<h3>🧰 Tools & Platforms\</h3>
 
-<p align="center">
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&perline=5](https://skillicons.dev/icons?i=git,github,vscode,postman,vercel\&perline=5)" alt="Development Tools" /> \</p>
 
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Rakib-webdev-code&theme=tokyonight&hide_border=true&border_radius=10"
-    alt="Md. Rakib GitHub Streak"
-  />
+\<h3>🤖 AI & Development\</h3>
 
-</p>
-<br />
+\<p>   \<img src="[https://img.shields.io/badge/Google%20Gemini-AI%20Integration-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google%20Gemini-AI%20Integration-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)" alt="Google Gemini" />   \<img src="[https://img.shields.io/badge/AI-Assisted%20Coding-00A67E?style=for-the-badge](https://img.shields.io/badge/AI-Assisted%20Coding-00A67E?style=for-the-badge)" alt="AI-Assisted Coding" /> \</p>
 
-<!-- ===================== CONNECT WITH ME ===================== -->
+---
 
-<h2>🌐 Connect With Me</h2>
+\<!-- ===================== FEATURED PROJECTS ===================== -->
 
-<p align="center">
+\<h2>🚀 Featured Projects\</h2>
 
-  <a href="https://rakib-webdev-code.github.io/About-Me/">
-    <img
-      src="https://img.shields.io/badge/Portfolio-Visit%20My%20Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"
-      alt="Portfolio"
-    />
-  </a>
+\<table> \<tr> \<td width="50%" valign="top">
 
-  <a href="mailto:tamimislam100100@gmail.com">
-    <img
-      src="https://img.shields.io/badge/Email-Contact%20Me-EC4899?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="Email"
-    />
-  </a>
+\<h3>🛒 GreenBasket\</h3>
 
-  <a href="https://github.com/Rakib-webdev-code">
-    <img
-      src="https://img.shields.io/badge/GitHub-Follow%20Me-111827?style=for-the-badge&logo=github&logoColor=white"
-      alt="GitHub"
-    />
-  </a>
+\<b>Smart Grocery Marketplace & Delivery System\</b>
 
-</p>
+\<p> A full-stack grocery marketplace featuring customer, admin, and store manager dashboards with product, cart, checkout, and order management functionality. \</p>
 
-<br />
+\<b>Key Features:\</b>
 
-<!-- ===================== FEATURED PROJECTS ===================== -->
+- Multi-role Authentication & Authorization
+- Admin and Store Manager Dashboards
+- Product and Store Management
+- Shopping Cart and Checkout
+- SSLCommerz Payment Integration
+- AI-Powered Shopping Assistant
+- Responsive User Interface
 
-<h2>📌 Featured Projects</h2>
+\<b>Tech Stack:\</b>
 
-<table>
-<tr>
+Next.js · TypeScript · Node.js · Express.js · MongoDB
 
-<td width="50%">
+\<p> \<a href="[https://green-basket-client-v2-rhouw6k7h-rakib-88b4.vercel.app/](https://green-basket-client-v2-rhouw6k7h-rakib-88b4.vercel.app/)">   \<img src="[https://img.shields.io/badge/Live%20Demo-Visit%20Project-22C55E?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Live%20Demo-Visit%20Project-22C55E?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="GreenBasket Live Demo" /> \</a> \</p>
 
-<h3>🌍 About Me Portfolio</h3>
+\<p> \<a href="[https://github.com/Rakib-webdev-code/GreenBasket-Client-V2](https://github.com/Rakib-webdev-code/GreenBasket-Client-V2)">Frontend Repository\</a> · \<a href="[https://github.com/Rakib-webdev-code/GreenBasket-Server-V2](https://github.com/Rakib-webdev-code/GreenBasket-Server-V2)">Backend Repository\</a> \</p>
 
-<p>
-A personal portfolio website showcasing my profile,
-skills, projects, and learning journey.
-</p>
+\</td>
 
-<p>
-<b>Tech:</b> HTML • CSS • JavaScript
-</p>
+\<td width="50%" valign="top">
 
-<p>
-<a href="https://rakib-webdev-code.github.io/About-Me/">
-🔗 Live Demo
-</a>
-</p>
+\<h3>🌍 Common Ground\</h3>
 
-</td>
+\<b>Full Stack Web Application\</b>
 
-<td width="50%">
+\<p>
+A modern web application developed with a focus on
+responsive design, user experience, and practical
+full-stack functionality.
+\</p>
 
-<h3>🚀 More Projects Coming Soon</h3>
+\<b>Highlights:\</b>
 
-<p>
-I'm currently learning React, TypeScript and modern
-web development technologies while building real-world projects.
-</p>
+- Modern User Interface
+- Responsive Design
+- Full Stack Application Development
+- Organized Project Structure
 
-<p>
-<b>Coming:</b> React • TypeScript • Tailwind CSS
-</p>
+\<b>Tech Stack:\</b>
 
-</td>
+MERN Stack
 
-</tr>
-</table>
+\<p> \<a href="[https://common-ground-client.vercel.app/](https://common-ground-client.vercel.app/)">   \<img src="[https://img.shields.io/badge/Live%20Demo-Visit%20Project-22C55E?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Live%20Demo-Visit%20Project-22C55E?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Common Ground Live Demo" /> \</a> \</p>
 
-<br />
+\<p> \<a href="[https://github.com/Rakib-webdev-code/common-ground-client](https://github.com/Rakib-webdev-code/common-ground-client)">GitHub Repository\</a> \</p>
 
-<!-- ===================== GOALS ===================== -->
+\</td>
+\</tr>
 
-<h2>🎯 My Goals</h2>
+\<tr>
+\<td width="50%" valign="top">
 
-<p align="center">
+\<h3>🛍️ ShopSphere\</h3>
 
-🚀 <b>Become a Professional Full Stack Developer</b>
+\<b>E-commerce Web Application\</b>
 
-<br /><br />
+\<p> An e-commerce application focused on modern shopping experiences, product browsing, and user-friendly interfaces. \</p>
 
-💻 <b>Build Real-World Projects</b>
+\<b>Highlights:\</b>
 
-<br /><br />
+- E-commerce Functionality
+- Product Browsing
+- Responsive User Interface
+- Modern Web Development
 
-🌍 <b>Contribute to Open Source</b>
+\<b>Tech Stack:\</b>
 
-<br /><br />
+MERN Stack
 
-🧠 <b>Master Modern Web Technologies</b>
+\<p> \<a href="[https://shopsphere-three-puce.vercel.app/](https://shopsphere-three-puce.vercel.app/)">   \<img src="[https://img.shields.io/badge/Live%20Demo-Visit%20Project-22C55E?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Live%20Demo-Visit%20Project-22C55E?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="ShopSphere Live Demo" /> \</a> \</p>
 
-</p>
+\<p> \<a href="[https://github.com/Rakib-webdev-code/shopsphere](https://github.com/Rakib-webdev-code/shopsphere)">GitHub Repository\</a> \</p>
 
-<br />
+\</td>
 
-<!-- ===================== LOCATION & CONTACT ===================== -->
+\<td width="50%" valign="top">
 
-<h2>📍 Location & Contact</h2>
+\<h3>💼 Personal Portfolio\</h3>
 
-<p align="center">
+\<b>Developer Portfolio Website\</b>
 
-🇧🇩 <b>Joypurhat, Rajshahi, Bangladesh</b>
+\<p> A professional portfolio showcasing my profile, technical expertise, featured projects, and development experience. \</p>
 
-<br /><br />
+\<b>Highlights:\</b>
 
-📧 <b>tamimislam100100@gmail.com</b>
+- Professional Developer Profile
+- Modern Responsive Design
+- Project Showcase
+- Interactive User Experience
 
-<br /><br />
+\<b>Tech Stack:\</b>
 
-🌐 <a href="https://rakib-webdev-code.github.io/About-Me/">
-<b>Portfolio</b>
-</a>
+Next.js · TypeScript · Tailwind CSS
 
-</p>
+\<p> \<a href="[https://md-rakib-six.vercel.app/](https://md-rakib-six.vercel.app/)">   \<img src="[https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-8B5CF6?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio Website" /> \</a> \</p>
 
-<br />
+\</td> \</tr> \</table>
 
-<!-- ===================== DEVELOPER MINDSET ===================== -->
+---
 
-<h2>💭 Developer Mindset</h2>
+\<!-- ===================== GITHUB ANALYTICS ===================== -->
 
-<p align="center">
-  <i>
-    "Learn. Build. Improve. Repeat."
-  </i>
-</p>
+\<h2>📊 GitHub Analytics\</h2>
 
-<br />
+\<p align="center">   \<img     src="[https://github-stats-extended.vercel.app/api?username=Rakib-webdev-code&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10](https://github-stats-extended.vercel.app/api?username=Rakib-webdev-code\&show_icons=true\&theme=tokyonight\&hide_border=true\&border_radius=10)"     alt="Md. Rakib GitHub Statistics"     height="180"   />   \<img     src="[https://github-stats-extended.vercel.app/api/top-langs?username=Rakib-webdev-code&layout=compact&theme=tokyonight&hide_border=true&border_radius=10](https://github-stats-extended.vercel.app/api/top-langs?username=Rakib-webdev-code\&layout=compact\&theme=tokyonight\&hide_border=true\&border_radius=10)"     alt="Top Programming Languages"     height="180"   /> \</p>
 
-<p align="center">
-  ⭐ Thanks for visiting my GitHub profile!
-</p>
+\<!-- ===================== GITHUB STREAK ===================== -->
+
+\<h2>🔥 GitHub Contribution Streak\</h2>
+
+\<p align="center">
+&#x20; \<img
+&#x20;   src="[https://github-readme-streak-stats.herokuapp.com/?user=Rakib-webdev-code&theme=tokyonight&hide_border=true&border_radius=10](https://github-readme-streak-stats.herokuapp.com/?user=Rakib-webdev-code\&theme=tokyonight\&hide_border=true\&border_radius=10)"
+&#x20;   alt="Md. Rakib GitHub Contribution Streak"
+&#x20; />
+\</p>
+
+---
+
+\<!-- ===================== PROFESSIONAL EXPERTISE ===================== -->
+
+\<h2>💡 Professional Expertise\</h2>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Full%20Stack-Development-00C7B7?style=for-the-badge](https://img.shields.io/badge/Full%20Stack-Development-00C7B7?style=for-the-badge)" alt="Full Stack Development" />   \<img src="[https://img.shields.io/badge/RESTful-API%20Development-3178C6?style=for-the-badge](https://img.shields.io/badge/RESTful-API%20Development-3178C6?style=for-the-badge)" alt="REST API Development" />   \<img src="[https://img.shields.io/badge/Responsive-UI%20Development-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Responsive-UI%20Development-8B5CF6?style=for-the-badge)" alt="Responsive UI" />   \<img src="[https://img.shields.io/badge/Database-Design-47A248?style=for-the-badge](https://img.shields.io/badge/Database-Design-47A248?style=for-the-badge)" alt="Database Design" />   \<img src="[https://img.shields.io/badge/Authentication-Security-111827?style=for-the-badge](https://img.shields.io/badge/Authentication-Security-111827?style=for-the-badge)" alt="Authentication Security" />   \<img src="[https://img.shields.io/badge/Payment-Integration-635BFF?style=for-the-badge](https://img.shields.io/badge/Payment-Integration-635BFF?style=for-the-badge)" alt="Payment Integration" /> \</p>
+
+---
+
+\<!-- ===================== CONNECT WITH ME ===================== -->
+
+\<h2>🌐 Connect With Me\</h2>
+
+\<p align="center">   \<a href="[https://md-rakib-six.vercel.app/](https://md-rakib-six.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio" />   \</a>   \<a href="[https://github.com/Rakib-webdev-code](https://github.com/Rakib-webdev-code)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="[https://www.linkedin.com/in/md-rakib-dv/](https://www.linkedin.com/in/md-rakib-dv/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="mailto\:tamimislam100100\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a> \</p>
+
+\<p align="center">   📍 \<b>Joypurhat, Rajshahi, Bangladesh\</b> \</p>
+
+---
+
+\<!-- ===================== FOOTER ===================== -->
+
+\<p align="center">
+&#x20; \<i>"Build. Solve. Create. Deliver."\</i>
+\</p>
+
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my GitHub profile!
+\</p>
