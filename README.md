@@ -1,9 +1,8 @@
 <!-- ===================== BANNER ===================== -->
 
-<p align="center">
-  <img src="./banner.png" alt="Md. Rakib - Full Stack Web Developer" width="100%" />
-</p>
-
+<div align="center">
+  <img src="./banner.png" width="100%" alt="Md. Rakib - Full Stack Developer" />
+</div>
 <br />
 
 <!-- ===================== CURRENTLY WORKING ON ===================== -->
