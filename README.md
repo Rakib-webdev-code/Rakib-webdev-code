@@ -197,12 +197,7 @@ Next.js · TypeScript · Tailwind CSS
 
 \<h2>🔥 GitHub Contribution Streak\</h2>
 
-\<p align="center">
-&#x20; \<img
-&#x20;   src="[https://github-readme-streak-stats.herokuapp.com/?user=Rakib-webdev-code&theme=tokyonight&hide_border=true&border_radius=10](https://github-readme-streak-stats.herokuapp.com/?user=Rakib-webdev-code\&theme=tokyonight\&hide_border=true\&border_radius=10)"
-&#x20;   alt="Md. Rakib GitHub Contribution Streak"
-&#x20; />
-\</p>
+\<p align="center">   \<img     src="[https://github-readme-streak-stats.herokuapp.com/?user=Rakib-webdev-code&theme=tokyonight&hide_border=true&border_radius=10](https://github-readme-streak-stats.herokuapp.com/?user=Rakib-webdev-code\&theme=tokyonight\&hide_border=true\&border_radius=10)"     alt="Md. Rakib GitHub Contribution Streak"   /> \</p>
 
 ---
 
