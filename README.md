@@ -103,7 +103,7 @@
       </ul>
       <b>Tech Stack:</b> Next.js · TypeScript · Node.js · Express.js · MongoDB
       <p>
-        <a href="https://green-basket-client-v2-rhouw6k7h-rakib-88b4.vercel.app/">
+        <a href="https://green-basket-client-v2.vercel.app/">
           <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-22C55E?style=for-the-badge&logo=vercel&logoColor=white" alt="GreenBasket Live Demo" />
         </a>
       </p>
